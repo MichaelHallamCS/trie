@@ -27,7 +27,6 @@ trie/
 ├── app.js       # Loads the word list, handles input, renders suggestions
 ├── trie.js      # Trie data structure
 ├── vis.js       # SVG tree visualization
-├── test.js      # Console tests for the trie
 └── data/
     └── words.txt  # Word list (one word per line, ~10,000 common English words)
 ```
@@ -63,14 +62,6 @@ L is the length of the word or prefix, and N is the number of nodes under the pr
 ## Word List
 
 `data/words.txt` is loaded on page load and inserted into the trie one word per line. It comes from the [google-10000-english](https://github.com/first20hours/google-10000-english) list of the most common English words (`google-10000-english.txt`). See that repo for the data's origin and license.
-
-## Tests
-
-`test.js` inserts a few words and logs the results of `containsWord`, `containsPrefix`, and `autocomplete` to the console. Since it uses ES module imports, run it with Node in module mode:
-
-```bash
-node --input-type=module < test.js
-```
 
 ## Tech Stack
 
