@@ -120,36 +120,4 @@ export class Trie {
             this.dfs(child, prefix + c, words);
         }
     }
-    
-    // // finds where the prefix ends and records each letter as it goes to the next
-    // autocomplete2(prefix){
-    //    let node = this.root;
-    //    let curr = "";
-    //    for (let i = 0; i < prefix.length; i++){
-    //         if (!node.children[prefix[i]]){
-    //             return [];
-    //         }
-    //         node = node.children[prefix[i]];
-    //         curr += prefix[i]
-    //    }
-    //    // collects the list of words once the prefix is found
-    //    let list = []
-    //    this.autocompleteHelper();
-    //    return list;
-    // }
-
-    // //autocomplete helper checks if a node is a full word or still have children
-    // autocompleteHelper(root, list, curr){
-    //     if (root.isWord){
-    //         list.push(curr);
-    //     }
-    //     if (!Object.keys(root.children).length){
-    //         return;
-    //     }
-    //     // Handles subtree
-    //     for (c in root.children){
-    //         this.autocompleteHelper(root.children.get(child), list, curr + child)
-    //     }
-    // }
-
 }
