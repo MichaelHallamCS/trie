@@ -4,7 +4,7 @@ An interactive web app that shows how a trie (prefix tree) finds words as you ty
 
 Built by Michael Hallam, Ethan Onesti, and Mark Herrell (Smooth Operators) for CS 351: Data Structures at UW-Green Bay.
 
-**Demo video:** https://youtu.be/wSzauk3ssXk
+**Demo video:** https://youtu.be/V9OlibEXLII
 
 **Live Site:** https://trie-me.vercel.app/
 
